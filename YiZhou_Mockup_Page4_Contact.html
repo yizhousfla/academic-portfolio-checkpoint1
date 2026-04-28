@@ -1,0 +1,80 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Source+Sans+3:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+.mock{font-family:'Source Sans 3',sans-serif;background:#f7f5f0;border:1px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;}
+.ticker{background:#1a2340;color:#e8d9a0;font-size:11px;padding:6px 0;white-space:nowrap;overflow:hidden;}
+.ticker-inner{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.nav{background:#1a2340;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:2px solid #c8a84b;}
+.nav-logo{font-family:'Playfair Display',serif;color:#fff;font-size:15px;font-weight:500;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#b0bad4;font-size:12px;text-decoration:none;letter-spacing:0.5px;}
+.nav-links a.active{color:#c8a84b;border-bottom:1px solid #c8a84b;padding-bottom:2px;}
+.body{display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:340px;}
+.left{padding:24px 28px;background:#fff;border-right:1px solid #e8e4dc;}
+.form-title{font-family:'Playfair Display',serif;font-size:18px;color:#1a2340;margin-bottom:4px;}
+.form-sub{font-size:11px;color:#aaa;margin-bottom:18px;}
+.field{margin-bottom:12px;}
+.field label{display:block;font-size:11px;color:#888;margin-bottom:4px;letter-spacing:0.4px;}
+.field input, .field select, .field textarea{width:100%;border:0.5px solid #d4cfc4;border-radius:var(--border-radius-md);padding:8px 10px;font-size:12px;font-family:'Source Sans 3',sans-serif;background:#faf9f7;color:#333;outline:none;}
+.field textarea{height:64px;resize:none;}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.submit-btn{width:100%;padding:10px;background:#1a2340;color:#c8a84b;border:none;border-radius:var(--border-radius-md);font-size:13px;font-family:'Source Sans 3',sans-serif;font-weight:500;cursor:pointer;margin-top:4px;letter-spacing:0.5px;}
+.right{padding:24px 24px;background:#f7f5f0;}
+.gb-title{font-family:'Playfair Display',serif;font-size:16px;color:#1a2340;margin-bottom:4px;}
+.gb-sub{font-size:11px;color:#aaa;margin-bottom:14px;}
+.gb-entry{background:#fff;border:0.5px solid #e0dcd4;border-radius:var(--border-radius-md);padding:10px 12px;margin-bottom:8px;}
+.gb-name{font-size:12px;font-weight:500;color:#1a2340;}
+.gb-date{font-size:10px;color:#bbb;margin-left:6px;}
+.gb-msg{font-size:11px;color:#666;margin-top:4px;line-height:1.5;}
+.gb-new{display:flex;gap:8px;margin-top:10px;}
+.gb-new input{flex:1;border:0.5px solid #d4cfc4;border-radius:var(--border-radius-md);padding:7px 10px;font-size:11px;font-family:'Source Sans 3',sans-serif;background:#fff;color:#333;}
+.gb-post{padding:7px 14px;background:#1a2340;color:#c8a84b;border:none;border-radius:var(--border-radius-md);font-size:11px;cursor:pointer;white-space:nowrap;}
+.page-label{text-align:center;font-size:10px;color:var(--color-text-secondary);padding:8px;letter-spacing:1px;background:#f7f5f0;}
+</style>
+<div class="mock">
+  <div class="ticker"><div class="ticker-inner">EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/JPY <span style="color:#fff;margin-left:4px;">149.32 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CNY <span style="color:#fff;margin-left:4px;">7.2451 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span></div></div>
+  <div class="nav">
+    <div class="nav-logo">Dr. Jane A. Chen</div>
+    <div class="nav-links">
+      <a href="#">Biography</a>
+      <a href="#">Publications</a>
+      <a href="#">Markets</a>
+      <a href="#" class="active">Contact</a>
+    </div>
+  </div>
+  <div class="body">
+    <div class="left">
+      <div class="form-title">Get in Touch</div>
+      <div class="form-sub">Sent via EmailJS · no server required</div>
+      <div class="row2">
+        <div class="field"><label>NAME</label><input type="text" placeholder="Your name" /></div>
+        <div class="field"><label>EMAIL</label><input type="email" placeholder="you@email.com" /></div>
+      </div>
+      <div class="field"><label>SUBJECT</label><input type="text" placeholder="Research inquiry, advising, etc." /></div>
+      <div class="field"><label>MESSAGE</label><textarea placeholder="Your message here..."></textarea></div>
+      <button class="submit-btn">Send Message</button>
+    </div>
+    <div class="right">
+      <div class="gb-title">Guestbook</div>
+      <div class="gb-sub">Live · powered by Firebase Firestore</div>
+      <div class="gb-entry">
+        <div><span class="gb-name">Marcus T.</span><span class="gb-date">Apr 12, 2025</span></div>
+        <div class="gb-msg">Dr. Chen's paper on carry trade returns completely changed how I think about FX risk. Incredible work!</div>
+      </div>
+      <div class="gb-entry">
+        <div><span class="gb-name">Priya S.</span><span class="gb-date">Mar 28, 2025</span></div>
+        <div class="gb-msg">Used your dataset on institutional ownership for my dissertation. Thank you for making it publicly available.</div>
+      </div>
+      <div class="gb-entry">
+        <div><span class="gb-name">Carlos R.</span><span class="gb-date">Feb 5, 2025</span></div>
+        <div class="gb-msg">Hoping to reach out about a potential collaboration on behavioral asset pricing. Sent an email!</div>
+      </div>
+      <div class="gb-new">
+        <input type="text" placeholder="Leave a note for Dr. Chen..." />
+        <button class="gb-post">Post</button>
+      </div>
+    </div>
+  </div>
+  <div class="page-label">PAGE 4 — CONTACT</div>
+</div>

@@ -1,0 +1,110 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Source+Sans+3:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+.mock{font-family:'Source Sans 3',sans-serif;background:#f7f5f0;border:1px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;}
+.ticker{background:#1a2340;color:#e8d9a0;font-size:11px;padding:6px 0;white-space:nowrap;overflow:hidden;}
+.ticker-inner{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.nav{background:#1a2340;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:2px solid #c8a84b;}
+.nav-logo{font-family:'Playfair Display',serif;color:#fff;font-size:15px;font-weight:500;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#b0bad4;font-size:12px;text-decoration:none;letter-spacing:0.5px;}
+.nav-links a.active{color:#c8a84b;border-bottom:1px solid #c8a84b;padding-bottom:2px;}
+.section-header{padding:16px 28px 10px;background:#fff;border-bottom:1px solid #e8e4dc;}
+.section-title{font-family:'Playfair Display',serif;font-size:16px;color:#1a2340;}
+.section-sub{font-size:11px;color:#aaa;margin-top:2px;}
+.quote-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px 28px;}
+.qcard{background:#fff;border:0.5px solid #e0dcd4;border-radius:var(--border-radius-md);padding:12px 14px;}
+.q-symbol{font-size:13px;font-weight:500;color:#1a2340;}
+.q-name{font-size:10px;color:#aaa;margin-bottom:8px;}
+.q-price{font-size:18px;font-weight:500;color:#1a2340;font-family:'Playfair Display',serif;}
+.q-change.up{font-size:11px;color:#2e7d4f;}
+.q-change.down{font-size:11px;color:#b03030;}
+.art-section{padding:0 28px 20px;}
+.art-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:10px;}
+.art-card{background:#fff;border:0.5px solid #e0dcd4;border-radius:var(--border-radius-md);overflow:hidden;}
+.art-img{height:60px;background:#d4cfc4;display:flex;align-items:center;justify-content:center;}
+.art-img-inner{width:40px;height:40px;border-radius:2px;background:#b8b3a8;}
+.art-info{padding:8px 10px;}
+.art-house{font-size:9px;color:#aaa;letter-spacing:0.6px;}
+.art-lot{font-size:11px;font-weight:500;color:#333;margin:2px 0;}
+.art-est{font-size:10px;color:#c8a84b;}
+.page-label{text-align:center;font-size:10px;color:var(--color-text-secondary);padding:8px;letter-spacing:1px;}
+</style>
+<div class="mock">
+  <div class="ticker"><div class="ticker-inner">EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/JPY <span style="color:#fff;margin-left:4px;">149.32 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CNY <span style="color:#fff;margin-left:4px;">7.2451 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CAD <span style="color:#fff;margin-left:4px;">1.3621 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span></div></div>
+  <div class="nav">
+    <div class="nav-logo">Dr. Jane A. Chen</div>
+    <div class="nav-links">
+      <a href="#">Biography</a>
+      <a href="#">Publications</a>
+      <a href="#" class="active">Markets</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+
+  <div class="section-header">
+    <div class="section-title">Stock &amp; ETF Quotes</div>
+    <div class="section-sub">Live data via Yahoo Finance API · updates every 60s</div>
+  </div>
+  <div class="quote-grid">
+    <div class="qcard">
+      <div class="q-symbol">SPY</div>
+      <div class="q-name">S&amp;P 500 ETF</div>
+      <div class="q-price">521.40</div>
+      <div class="q-change up">▲ +1.23 (0.24%)</div>
+    </div>
+    <div class="qcard">
+      <div class="q-symbol">QQQ</div>
+      <div class="q-name">Nasdaq-100 ETF</div>
+      <div class="q-price">440.72</div>
+      <div class="q-change up">▲ +2.08 (0.47%)</div>
+    </div>
+    <div class="qcard">
+      <div class="q-symbol">VTI</div>
+      <div class="q-name">Total Market ETF</div>
+      <div class="q-price">238.95</div>
+      <div class="q-change down">▼ −0.54 (0.23%)</div>
+    </div>
+    <div class="qcard">
+      <div class="q-symbol">BRK.B</div>
+      <div class="q-name">Berkshire Hathaway</div>
+      <div class="q-price">407.10</div>
+      <div class="q-change up">▲ +3.45 (0.85%)</div>
+    </div>
+  </div>
+
+  <div class="art-section">
+    <div class="section-header" style="padding:10px 0 8px;border-bottom:1px solid #e8e4dc;">
+      <div class="section-title">Art Auction Results</div>
+      <div class="section-sub">Recent highlights from Christie's, Sotheby's &amp; Phillips</div>
+    </div>
+    <div class="art-grid">
+      <div class="art-card">
+        <div class="art-img"><div class="art-img-inner"></div></div>
+        <div class="art-info">
+          <div class="art-house">CHRISTIE'S · NEW YORK</div>
+          <div class="art-lot">Basquiat — Untitled, 1982</div>
+          <div class="art-est">Sold: $27.4M · Est. $22–28M</div>
+        </div>
+      </div>
+      <div class="art-card">
+        <div class="art-img"><div class="art-img-inner"></div></div>
+        <div class="art-info">
+          <div class="art-house">SOTHEBY'S · LONDON</div>
+          <div class="art-lot">Hockney — Pool with Figures</div>
+          <div class="art-est">Sold: £9.1M · Est. £7–10M</div>
+        </div>
+      </div>
+      <div class="art-card">
+        <div class="art-img"><div class="art-img-inner"></div></div>
+        <div class="art-info">
+          <div class="art-house">PHILLIPS · HONG KONG</div>
+          <div class="art-lot">Yoshitomo Nara — Sleepless Night</div>
+          <div class="art-est">Sold: HK$18.2M · Est. HK$15–20M</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="page-label">PAGE 3 — MARKETS</div>
+</div>

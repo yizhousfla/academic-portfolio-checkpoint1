@@ -1,0 +1,88 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Source+Sans+3:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+.mock{font-family:'Source Sans 3',sans-serif;background:#f7f5f0;border:1px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;}
+.ticker{background:#1a2340;color:#e8d9a0;font-size:11px;padding:6px 0;white-space:nowrap;overflow:hidden;}
+.ticker-inner{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.ticker-item{display:inline-block;padding:0 28px;}
+.ticker-item span{color:#fff;margin-left:6px;}
+.nav{background:#1a2340;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:2px solid #c8a84b;}
+.nav-logo{font-family:'Playfair Display',serif;color:#fff;font-size:15px;font-weight:500;letter-spacing:0.5px;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#b0bad4;font-size:12px;text-decoration:none;letter-spacing:0.5px;}
+.nav-links a.active{color:#c8a84b;border-bottom:1px solid #c8a84b;padding-bottom:2px;}
+.hero{display:flex;gap:28px;padding:28px 28px 24px;background:#fff;border-bottom:1px solid #e8e4dc;}
+.prof-photo{width:130px;height:160px;border-radius:4px;background:linear-gradient(135deg,#d4cfc4 0%,#b8b3a8 100%);flex-shrink:0;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;}
+.prof-photo-inner{width:100%;height:100%;background:#c9c3b8;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;}
+.avatar-circle{width:70px;height:70px;border-radius:50%;background:#8a7e72;margin-bottom:0;}
+.avatar-body{width:110px;height:80px;background:#8a7e72;border-radius:50% 50% 0 0;}
+.bio-content{flex:1;}
+.bio-name{font-family:'Playfair Display',serif;font-size:22px;color:#1a2340;font-weight:500;margin-bottom:4px;}
+.bio-title{font-size:13px;color:#c8a84b;font-weight:500;letter-spacing:0.5px;margin-bottom:10px;}
+.bio-dept{font-size:12px;color:#666;margin-bottom:14px;}
+.bio-text{font-size:12.5px;color:#444;line-height:1.7;margin-bottom:14px;}
+.bio-tags{display:flex;flex-wrap:wrap;gap:6px;}
+.tag{background:#f0ede6;color:#5a5040;font-size:11px;padding:3px 10px;border-radius:20px;border:0.5px solid #d4cfc4;}
+.sections{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;padding:16px 28px 20px;background:#f7f5f0;}
+.card{background:#fff;border-radius:var(--border-radius-md);border:0.5px solid var(--color-border-tertiary);padding:14px;}
+.card-label{font-size:10px;color:#999;letter-spacing:0.8px;margin-bottom:8px;}
+.card-num{font-size:22px;font-weight:500;color:#1a2340;font-family:'Playfair Display',serif;}
+.card-sub{font-size:11px;color:#888;margin-top:3px;}
+.page-label{text-align:center;font-size:10px;color:var(--color-text-secondary);padding:8px;letter-spacing:1px;}
+</style>
+<div class="mock">
+  <div class="ticker">
+    <div class="ticker-inner">
+      EUR/USD <span>1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span>1.2714 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/JPY <span>149.32 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CNY <span>7.2451 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CAD <span>1.3621 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;AUD/USD <span>0.6512 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;EUR/USD <span>1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span>1.2714 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/JPY <span>149.32 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CNY <span>7.2451 ▼</span>
+    </div>
+  </div>
+  <div class="nav">
+    <div class="nav-logo">Dr. Jane A. Chen</div>
+    <div class="nav-links">
+      <a href="#" class="active">Biography</a>
+      <a href="#">Publications</a>
+      <a href="#">Markets</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="prof-photo">
+      <div style="width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#c5bfb3;">
+        <div style="width:60px;height:60px;border-radius:50%;background:#8a7e72;margin-bottom:0;"></div>
+        <div style="width:110px;height:75px;background:#8a7e72;border-radius:50% 50% 0 0;"></div>
+      </div>
+    </div>
+    <div class="bio-content">
+      <div class="bio-name">Dr. Jane A. Chen</div>
+      <div class="bio-title">Associate Professor of Finance</div>
+      <div class="bio-dept">Lam Family College of Business · San Francisco State University</div>
+      <div class="bio-text">Dr. Chen's research focuses on international capital markets, behavioral finance, and asset pricing anomalies. She has published extensively in top-tier finance and economics journals, and her work has been featured in the Financial Times and the Wall Street Journal. Prior to joining SFSU, she held postdoctoral positions at the University of Chicago Booth School of Business.</div>
+      <div class="bio-tags">
+        <span class="tag">Asset Pricing</span>
+        <span class="tag">Behavioral Finance</span>
+        <span class="tag">Capital Markets</span>
+        <span class="tag">FX Markets</span>
+        <span class="tag">International Finance</span>
+      </div>
+    </div>
+  </div>
+  <div class="sections">
+    <div class="card">
+      <div class="card-label">PUBLICATIONS</div>
+      <div class="card-num">34</div>
+      <div class="card-sub">Peer-reviewed journals</div>
+    </div>
+    <div class="card">
+      <div class="card-label">CITATIONS</div>
+      <div class="card-num">1,842</div>
+      <div class="card-sub">Google Scholar</div>
+    </div>
+    <div class="card">
+      <div class="card-label">H-INDEX</div>
+      <div class="card-num">18</div>
+      <div class="card-sub">As of 2025</div>
+    </div>
+  </div>
+  <div class="page-label">PAGE 1 — BIOGRAPHY</div>
+</div>

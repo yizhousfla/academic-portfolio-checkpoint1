@@ -1,0 +1,96 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Source+Sans+3:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+.mock{font-family:'Source Sans 3',sans-serif;background:#f7f5f0;border:1px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);overflow:hidden;}
+.ticker{background:#1a2340;color:#e8d9a0;font-size:11px;padding:6px 0;white-space:nowrap;overflow:hidden;}
+.ticker-inner{display:inline-block;animation:scroll 18s linear infinite;}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.nav{background:#1a2340;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;border-bottom:2px solid #c8a84b;}
+.nav-logo{font-family:'Playfair Display',serif;color:#fff;font-size:15px;font-weight:500;}
+.nav-links{display:flex;gap:20px;}
+.nav-links a{color:#b0bad4;font-size:12px;text-decoration:none;letter-spacing:0.5px;}
+.nav-links a.active{color:#c8a84b;border-bottom:1px solid #c8a84b;padding-bottom:2px;}
+.page-header{padding:18px 28px 12px;background:#fff;border-bottom:1px solid #e8e4dc;}
+.page-title{font-family:'Playfair Display',serif;font-size:20px;color:#1a2340;font-weight:500;}
+.page-sub{font-size:12px;color:#888;margin-top:3px;}
+.filter-bar{display:flex;gap:8px;padding:10px 28px;background:#f7f5f0;border-bottom:1px solid #e8e4dc;align-items:center;}
+.filter-btn{font-size:11px;padding:4px 12px;border-radius:20px;border:0.5px solid #c8c4bc;background:#fff;color:#555;cursor:pointer;}
+.filter-btn.active{background:#1a2340;color:#c8a84b;border-color:#1a2340;}
+.pub-list{padding:16px 28px 20px;display:flex;flex-direction:column;gap:10px;}
+.pub-entry{background:#fff;border:0.5px solid #e0dcd4;border-radius:var(--border-radius-md);padding:14px 16px;display:flex;gap:14px;align-items:flex-start;}
+.pub-year{font-size:12px;font-weight:500;color:#c8a84b;min-width:36px;margin-top:2px;}
+.pub-body{flex:1;}
+.pub-journal{font-size:10px;color:#999;letter-spacing:0.6px;margin-bottom:4px;}
+.pub-title{font-size:13px;color:#1a5276;font-weight:500;margin-bottom:5px;line-height:1.4;}
+.pub-title:hover{text-decoration:underline;cursor:pointer;}
+.pub-authors{font-size:11px;color:#888;line-height:1.4;}
+.pub-badge{font-size:10px;padding:2px 8px;border-radius:10px;background:#f0ede6;color:#7a6a50;border:0.5px solid #d4cfc4;margin-left:8px;}
+.page-label{text-align:center;font-size:10px;color:var(--color-text-secondary);padding:8px;letter-spacing:1px;}
+</style>
+<div class="mock">
+  <div class="ticker"><div class="ticker-inner">EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/JPY <span style="color:#fff;margin-left:4px;">149.32 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CNY <span style="color:#fff;margin-left:4px;">7.2451 ▼</span>&nbsp;&nbsp;&nbsp;&nbsp;USD/CAD <span style="color:#fff;margin-left:4px;">1.3621 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;EUR/USD <span style="color:#fff;margin-left:4px;">1.0842 ▲</span>&nbsp;&nbsp;&nbsp;&nbsp;GBP/USD <span style="color:#fff;margin-left:4px;">1.2714 ▼</span></div></div>
+  <div class="nav">
+    <div class="nav-logo">Dr. Jane A. Chen</div>
+    <div class="nav-links">
+      <a href="#">Biography</a>
+      <a href="#" class="active">Publications</a>
+      <a href="#">Markets</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+  <div class="page-header">
+    <div class="page-title">Publications</div>
+    <div class="page-sub">34 peer-reviewed articles · dynamically rendered from data array</div>
+  </div>
+  <div class="filter-bar">
+    <span style="font-size:11px;color:#888;margin-right:4px;">Filter:</span>
+    <div class="filter-btn active">All</div>
+    <div class="filter-btn">2020–2025</div>
+    <div class="filter-btn">2015–2019</div>
+    <div class="filter-btn">Pre-2015</div>
+  </div>
+  <div class="pub-list">
+    <div class="pub-entry">
+      <div class="pub-year">2024</div>
+      <div class="pub-body">
+        <div class="pub-journal">JOURNAL OF FINANCE</div>
+        <div class="pub-title">Attention Allocation and Return Predictability in Cross-Listed Equities</div>
+        <div class="pub-authors">Chen, J. A., Ramirez, D., &amp; Liu, W.</div>
+      </div>
+      <span class="pub-badge">Forthcoming</span>
+    </div>
+    <div class="pub-entry">
+      <div class="pub-year">2023</div>
+      <div class="pub-body">
+        <div class="pub-journal">REVIEW OF FINANCIAL STUDIES</div>
+        <div class="pub-title">Currency Carry Trade Returns and Global Risk Sentiment</div>
+        <div class="pub-authors">Chen, J. A. &amp; Park, S.</div>
+      </div>
+    </div>
+    <div class="pub-entry">
+      <div class="pub-year">2022</div>
+      <div class="pub-body">
+        <div class="pub-journal">JOURNAL OF FINANCIAL ECONOMICS</div>
+        <div class="pub-title">Institutional Ownership, Liquidity, and the Cross-Section of Stock Returns</div>
+        <div class="pub-authors">Chen, J. A., Torres, M., &amp; Gupta, R.</div>
+      </div>
+    </div>
+    <div class="pub-entry">
+      <div class="pub-year">2021</div>
+      <div class="pub-body">
+        <div class="pub-journal">JOURNAL OF FINANCIAL AND QUANTITATIVE ANALYSIS</div>
+        <div class="pub-title">Sentiment, Disagreement, and the Cross-Section of Expected Returns</div>
+        <div class="pub-authors">Chen, J. A.</div>
+      </div>
+    </div>
+    <div class="pub-entry">
+      <div class="pub-year">2019</div>
+      <div class="pub-body">
+        <div class="pub-journal">AMERICAN ECONOMIC REVIEW</div>
+        <div class="pub-title">Exchange Rate Disconnect and Firm-Level Hedging Behavior</div>
+        <div class="pub-authors">Chen, J. A. &amp; Watanabe, K.</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-label">PAGE 2 — PUBLICATIONS</div>
+</div>
